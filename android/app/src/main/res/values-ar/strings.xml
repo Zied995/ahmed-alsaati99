@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">أحمد الساعاتي - محاسبة</string>
+    <string name="app_name_short">أحمد الساعاتي</string>
+    <string name="default_web_client_id">YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com</string>
+    
+    <!-- الأذونات -->
+    <string name="permission_camera_rationale">يحتاج التطبيق للوصول للكاميرا لمسح المستندات</string>
+    <string name="permission_storage_rationale">يحتاج التطبيق للوصول للتخزين لحفظ النسخ الاحتياطية</string>
+    <string name="permission_notification_rationale">يحتاج التطبيق لإرسال الإشعارات المهمة</string>
+    
+    <!-- النسخ الاحتياطي -->
+    <string name="backup_title">النسخ الاحتياطي</string>
+    <string name="backup_create">إنشاء نسخة احتياطية</string>
+    <string name="backup_restore">استعادة نسخة احتياطية</string>
+    <string name="backup_auto">النسخ التلقائي</string>
+    <string name="backup_google_drive">Google Drive</string>
+    <string name="backup_local">محلي</string>
+    <string name="backup_success">تم النسخ الاحتياطي بنجاح</string>
+    <string name="backup_error">فشل النسخ الاحتياطي</string>
+    <string name="restore_success">تم الاستعادة بنجاح</string>
+    <string name="restore_error">فشل الاستعادة</string>
+    
+    <!-- المعاملات -->
+    <string name="transaction_income">داخل</string>
+    <string name="transaction_expense">خارج</string>
+    <string name="transaction_salary">راتب</string>
+    <string name="transaction_add">إضافة معاملة</string>
+    <string name="transaction_edit">تعديل معاملة</string>
+    <string name="transaction_delete">حذف معاملة</string>
+    <string name="transaction_amount">المبلغ</string>
+    <string name="transaction_description">الوصف</string>
+    <string name="transaction_category">الفئة</string>
+    <string name="transaction_date">التاريخ</string>
+    <string name="transaction_time">الوقت</string>
+    <string name="transaction_currency">العملة</string>
+    
+    <!-- العملات -->
+    <string name="currency_usd">دولار أمريكي</string>
+    <string name="currency_usd_symbol">\$</string>
+    <string name="currency_iqd">دينار عراقي</string>
+    <string name="currency_iqd_symbol">د.ع</string>
+    
+    <!-- الموظفين -->
+    <string name="employee_title">الموظفين</string>
+    <string name="employee_add">إضافة موظف</string>
+    <string name="employee_edit">تعديل موظف</string>
+    <string name="employee_delete">حذف موظف</string>
+    <string name="employee_name">الاسم</string>
+    <string name="employee_position">المنصب</string>
+    <string name="employee_salary">الراتب</string>
+    <string name="employee_hire_date">تاريخ التعيين</string>
+    <string name="employee_phone">الهاتف</string>
+    <string name="employee_email">البريد الإلكتروني</string>
+    <string name="employee_address">العنوان</string>
+    <string name="employee_active">نشط</string>
+    <string name="employee_inactive">غير نشط</string>
+    
+    <!-- الرواتب -->
+    <string name="salary_sheet_title">منشيت الرواتب</string>
+    <string name="salary_sheet_create">إنشاء منشيت</string>
+    <string name="salary_sheet_period">الفترة</string>
+    <string name="salary_sheet_employees">الموظفين</string>
+    <string name="salary_sheet_base_salary">الراتب الأساسي</string>
+    <string name="salary_sheet_allowances">البدلات</string>
+    <string name="salary_sheet_deductions">الاستقطاعات</string>
+    <string name="salary_sheet_net_salary">صافي الراتب</string>
+    <string name="salary_sheet_paid">مدفوع</string>
+    <string name="salary_sheet_unpaid">غير مدفوع</string>
+    <string name="salary_sheet_total">الإجمالي</string>
+    
+    <!-- التقارير -->
+    <string name="reports_title">التقارير</string>
+    <string name="reports_period">الفترة</string>
+    <string name="reports_week">أسبوع</string>
+    <string name="reports_month">شهر</string>
+    <string name="reports_year">سنة</string>
+    <string name="reports_all">الكل</string>
+    <string name="reports_income">الإيرادات</string>
+    <string name="reports_expense">المصروفات</string>
+    <string name="reports_balance">الرصيد</string>
+    <string name="reports_category_breakdown">تفصيل حسب الفئة</string>
+    
+    <!-- الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_ar">العربية</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_default_currency">العملة الافتراضية</string>
+    <string name="settings_notifications">الإشعارات</string>
+    <string name="settings_sound">الأصوات</string>
+    <string name="settings_vibration">الاهتزاز</string>
+    <string name="settings_privacy">سياسة الخصوصية</string>
+    <string name="settings_terms">شروط الاستخدام</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_version">الإصدار</string>
+    <string name="settings_developer">المطور</string>
+    <string name="settings_rights">جميع الحقوق محفوظة لـ زيد أياد</string>
+    
+    <!-- عام -->
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="confirm">تأكيد</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="ok">موافق</string>
+    <string name="loading">جاري التحميل...</string>
+    <string name="no_data">لا توجد بيانات</string>
+    <string name="search">بحث</string>
+    <string name="filter">فلترة</string>
+    <string name="export">تصدير</string>
+    <string name="import">استيراد</string>
+    <string name="share">مشاركة</string>
+    <string name="refresh">تحديث</string>
+    <string name="close">إغلاق</string>
+    <string name="done">تم</string>
+    
+    <!-- رسائل -->
+    <string name="msg_confirm_delete">هل أنت متأكد من الحذف؟</string>
+    <string name="msg_confirm_clear_all">هل تريد مسح جميع البيانات؟ لا يمكن التراجع.</string>
+    <string name="msg_no_internet">لا يوجد اتصال بالإنترنت</string>
+    <string name="msg_permission_denied">تم رفض الإذن</string>
+    <string name="msg_file_not_found">الملف غير موجود</string>
+    <string name="msg_invalid_amount">مبلغ غير صحيح</string>
+    <string name="msg_required_field">هذا الحقل مطلوب</string>
+</resources>

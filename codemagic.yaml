@@ -1,0 +1,77 @@
+workflows:
+  ios-build:
+    name: iOS Build & Deploy
+    max_build_duration: 60
+    instance_type: mac_mini_m1
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    triggering:
+      events:
+        - push
+        - pull_request
+        - tag
+      branch_patterns:
+        - pattern: main
+          include: true
+        - pattern: '*'
+          include: false
+    scripts:
+      - name: Install Flutter dependencies
+        script: flutter pub get
+      - name: Install CocoaPods dependencies
+        script: cd ios && pod install && cd ..
+      - name: Build iOS Release
+        script: flutter build ios --release --no-codesign
+      - name: Code Signing
+        script: |
+          xcode-project use-provisioning-profile \
+            --project ios/Runner.xcodeproj \
+            --scheme Runner \
+            --configuration Release
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - build/ios/xcarchive/*.xcarchive
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      email:
+        recipients:
+          - your-email@example.com
+        notify:
+          success: true
+          failure: true
+      app_store_connect:
+        auth: integration_id
+        submit_to_testflight: true
+        beta_groups:
+          - Testers
+        notify_testers: true
+
+  android-build:
+    name: Android Build
+    max_build_duration: 30
+    instance_type: linux
+    environment:
+      flutter: stable
+    triggering:
+      events:
+        - push
+        - pull_request
+      branch_patterns:
+        - pattern: main
+          include: true
+    scripts:
+      - name: Install Flutter dependencies
+        script: flutter pub get
+      - name: Build Android Release
+        script: flutter build apk --release
+    artifacts:
+      - build/app/outputs/flutter-apk/*.apk
+    publishing:
+      email:
+        recipients:
+          - your-email@example.com
+        notify:
+          success: true
+          failure: true

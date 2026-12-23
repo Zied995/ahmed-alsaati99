@@ -1,0 +1,84 @@
+name: ahmed_alsaati_accounting
+description: تطبيق محاسبة أحمد الساعاتي - إدارة مالية متكاملة مع دعم العملات المتعددة والنسخ الاحتياطي
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # إدارة الحالة
+  provider: ^6.1.1
+  # قاعدة البيانات المحلية
+  sqflite: ^2.3.2
+  path: ^1.9.0
+  # تنسيق التواريخ
+  intl: ^0.19.0
+  # أيقونات جميلة
+  flutter_svg: ^2.0.9
+  # رسوم متحركة
+  lottie: ^3.1.0
+  # تخزين آمن
+  flutter_secure_storage: ^9.0.0
+  # مشاركة الملفات
+  share_plus: ^10.0.0
+  # اختيار الملفات
+  file_picker: ^8.1.2
+  # المسار المؤقت
+  path_provider: ^2.1.2
+  # إشعارات
+  flutter_local_notifications: ^17.2.2
+  # Google Sign In للدرايف
+  google_sign_in: ^6.2.1
+  # Google Drive API
+  googleapis: ^13.1.0
+  googleapis_auth: ^1.6.0
+  # HTTP
+  http: ^1.2.0
+  # شارات
+  badges: ^3.1.2
+  # رسوم بيانية
+  fl_chart: ^0.69.0
+  # ألوان متدرجة
+  gradient_borders: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/fonts/
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+        - asset: assets/fonts/Tajawal-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Tajawal-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Tajawal-ExtraBold.ttf
+          weight: 800
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
